@@ -6,4 +6,4 @@ Check-WarningsErrors - 3
 
 Get-NetworkInfo -3
 
-Check-OpenPorts
+Check-OpenPorts -3
